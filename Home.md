@@ -9,12 +9,10 @@
 ![9c5bf693-1d7a-4968-9f66-4731d7bf4fe7](https://github.com/lemuelmgsn/the-client-website/assets/144004180/b52f58e9-527c-4e21-8a34-b41bd1c91a76)
 ![195f08b5-18c3-4a2a-8edf-1f9274ca7336](https://github.com/lemuelmgsn/the-client-website/assets/144004180/d09aa8a6-3039-46b8-a1fb-08b39ca12c31)
 
-# Feedback
 
-Headers (h1, h2, h3) aanpassen. bij Logo, Kopjes van artikelen en Contact us!.
 
-# Briefing
-[Briefing-SquadE.docx](https://github.com/lemuelmgsn/the-client-website/files/12764154/Briefing-SquadE.docx)
+
+
 
 
 
