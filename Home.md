@@ -13,3 +13,8 @@
 
 Headers (h1, h2, h3) aanpassen. bij Logo, Kopjes van artikelen en Contact us!.
 
+# Briefing
+[Briefing-SquadE.docx](https://github.com/lemuelmgsn/the-client-website/files/12764154/Briefing-SquadE.docx)
+
+
+
