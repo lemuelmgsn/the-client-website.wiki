@@ -13,7 +13,6 @@ De wirefrime in Figma gemaakt om een betere idee te krijgen van hoe het er uit g
 
 Ik heb vandaag met de b-RAIN app foto van SPATwater in de Github een mobiel met de b-RAIN app gemaakt zodat ik het wat mooier op de website kon zetten inplaats van alleen de b-RAIN app.
 
-<img width="382" alt="b-RAIN app" src="https://github.com/lemuelmgsn/the-client-website/assets/144004180/7d912878-90fd-4408-93a9-1ef3393aa3c9">
-![iphone](https://github.com/lemuelmgsn/the-client-website/assets/144004180/b37168fd-d32a-418f-8e0a-671006fcdba9)
-![b-RAIN mobiele app](https://github.com/lemuelmgsn/the-client-website/assets/144004180/e5fbe9c4-e9aa-4161-8e3d-3d6b2b56d577)
+![b-RAIN mobiele app](https://github.com/lemuelmgsn/the-client-website/assets/144004180/eb972471-bd4d-454e-91c4-3513a2ca1d34)
+![iphone](https://github.com/lemuelmgsn/the-client-website/assets/144004180/b948074d-19d9-4e77-bdca-1c9b00d673ee)
 
