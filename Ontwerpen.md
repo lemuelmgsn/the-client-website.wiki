@@ -1,4 +1,4 @@
-Ik heb bij het ontwerpen van de b-RAIN website de user story's gebruikt waarbij de opdrachtgever voor b-RAIN een website wil die potentiele investeerders aantrekt en met dezelfde huisstijl van SPATwater. Ik heb op basis daarvan een paar schetsen gemaakt en de beste uitgekozen voor een breakdownschets. 
+Ik heb bij het ontwerpen van de b-RAIN website de user story's gebruikt waarbij de opdrachtgever voor b-RAIN een website wil die potentiele investeerders aantrekt en dezelfde huisstijl heeft van SPATwater, ook wilde hij duidelijk een contact knopje zodat een gebruiker makkelijk en sneller erop klikt. Ik heb op basis daarvan een paar schetsen gemaakt en de beste uitgekozen voor een breakdownschets. 
 
 ![2a275d06-5e89-4e9c-98f2-6157eedb18af](https://github.com/lemuelmgsn/the-client-website/assets/144004180/84388442-0037-4277-ad52-2f754e313cda)
 ![92783b64-19bb-471f-82da-71a1fedbf457](https://github.com/lemuelmgsn/the-client-website/assets/144004180/5c9993b9-5cab-4e31-ad8c-b879b26cdc4c)
