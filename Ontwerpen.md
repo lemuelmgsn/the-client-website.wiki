@@ -21,7 +21,6 @@ Ik heb daarnaast beide foto's wat breder gemaakt zodat het niet een vierkant is 
 
 ![Regenpijp naar tegels](https://github.com/lemuelmgsn/the-client-website/assets/144004180/3e8cbf8b-5a11-4632-b87a-8da8a9a00b65)
 ![Regenpijp naar Regenton](https://github.com/lemuelmgsn/the-client-website/assets/144004180/13704a64-006d-4d4f-ba70-b79f7a6b2d27)
-![2023-10-04 (6)](https://github.com/lemuelmgsn/
-![2023-10-04 (8)](https://github.com/lemuelmgsn/the-client-website/assets/144004180/2c665b9c-627d-49fd-88ab-0bae117a1f36)
-
+![2023-10-04 (6)](https://github.com/lemuelmgsn/the-client-website/assets/144004180/1f8403ab-675d-4152-9f8f-bc876af7f479)
+![2023-10-04 (8)](https://github.com/lemuelmgsn/the-client-website/assets/144004180/a54b49c3-4385-499b-abf7-3705d9dc9c6c)
 
