@@ -16,3 +16,12 @@ Ik heb vandaag met de b-RAIN app foto van SPATwater in de Github een mobiel met 
 ![iphone](https://github.com/lemuelmgsn/the-client-website/assets/144004180/eac08e7b-c636-4822-8f48-d0c989e53082)
 <img width="382" alt="b-RAIN app" src="https://github.com/lemuelmgsn/the-client-website/assets/144004180/90b133f7-c555-4f71-9ffd-e0cd2c261f39">
 ![b-RAIN mobiele app](https://github.com/lemuelmgsn/the-client-website/assets/144004180/7cc1fe54-5b0f-4ecb-a80f-364d83c78f3c)
+
+Ik heb daarnaast beide foto's wat breder gemaakt zodat het niet een vierkant is maar een rechthoek voor de website.
+
+![Regenpijp naar tegels](https://github.com/lemuelmgsn/the-client-website/assets/144004180/3e8cbf8b-5a11-4632-b87a-8da8a9a00b65)
+![Regenpijp naar Regenton](https://github.com/lemuelmgsn/the-client-website/assets/144004180/13704a64-006d-4d4f-ba70-b79f7a6b2d27)
+![2023-10-04 (6)](https://github.com/lemuelmgsn/
+![2023-10-04 (8)](https://github.com/lemuelmgsn/the-client-website/assets/144004180/2c665b9c-627d-49fd-88ab-0bae117a1f36)
+the-client-website/assets/144004180/6efd1a1d-3292-4f6c-8977-feac515cf38b)
+
