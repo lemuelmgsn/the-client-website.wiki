@@ -3,3 +3,8 @@ Ik heb bij het ontwerpen van de b-RAIN website de user story's gebruikt waarbij 
 
 ![2a275d06-5e89-4e9c-98f2-6157eedb18af](https://github.com/lemuelmgsn/the-client-website/assets/144004180/84388442-0037-4277-ad52-2f754e313cda)
 ![92783b64-19bb-471f-82da-71a1fedbf457](https://github.com/lemuelmgsn/the-client-website/assets/144004180/5c9993b9-5cab-4e31-ad8c-b879b26cdc4c)
+
+## 26 September
+De wirefrime in Figma gemaakt om een betere idee te krijgen van hoe het er uit gaat zien.
+
+![2023-10-05](https://github.com/lemuelmgsn/the-client-website/assets/144004180/af1458eb-e357-4f20-a7c1-f9d8c0b487a4)
