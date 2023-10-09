@@ -20,18 +20,19 @@ Vandaag de nav-bar fixed gemaakt zodat hij altijd bovenaan staat waardoor je mak
 
 ## 9 September
 ### Code conventies
+https://google.github.io/styleguide/htmlcssguide.html
 
-3.1.4 Multimedia Fallback : Provide alternative contents for multimedia. Ik gebruik vaak geen alt als ik een img gebruik.
+1 Multimedia Fallback : Provide alternative contents for multimedia. Ik gebruik vaak geen alt als ik een img gebruik.
 
-3.2.1 General Formatting : Use a new line for every block, list, or table element, and indent every such child element. Zorgt voor een betere en nettere overzicht van code.
+2 General Formatting : Use a new line for every block, list, or table element, and indent every such child element. Zorgt voor een betere en nettere overzicht van code.
 
-4.1.2 Class Naming : Use meaningful or generic class names. Soms gebruik ik onhandige namen voor class names zoals "h22".
+3 Class Naming : Use meaningful or generic class names. Soms gebruik ik onhandige namen voor class names zoals "h22".
 
-4.1.6 Type Selectors : Avoid qualifying class names with type selectors. 
+4 Type Selectors : Avoid qualifying class names with type selectors. 
 
-4.1.8 Shorthand Properties : Use shorthand properties if possible. Het is makkelijker en kost minder ruimte in je code.
+5 Shorthand Properties : Use shorthand properties if possible. Het is makkelijker en kost minder ruimte in je code.
 
-4.2.7 Rule Separation : Separate rules by new lines. Zorgt voor betere overzicht en is netter.
+6 Rule Separation : Separate rules by new lines. Zorgt voor betere overzicht en is netter.
 
 
 
