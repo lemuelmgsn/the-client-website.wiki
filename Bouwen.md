@@ -20,7 +20,6 @@ Vandaag de nav-bar fixed gemaakt zodat hij altijd bovenaan staat waardoor je mak
 
 ## 9 September
 ### Code conventies
-https://google.github.io/styleguide/htmlcssguide.html
 
 1 Multimedia Fallback : Provide alternative contents for multimedia. Ik gebruik vaak geen alt als ik een img gebruik.
 
